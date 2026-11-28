@@ -1,0 +1,33 @@
+{
+  "subject": "bicicletta immaginaria che viaggia da sola su un ponte ad archi: una grande ruota anteriore con i raggi a fiore e una piccola ruota posteriore, un parasole a spicchi piantato sul sellino come un tettuccio, un cestino intrecciato pieno di frutti tondi e una valigia a pois legata al portapacchi, sotto un arcobaleno gigante che incornicia il sole, tra montagne innevate e un fiume a riccioli con gocce che schizzano",
+  "technique": "arcobaleno pop a cinque fasce concentriche che taglia la tela e continua oltre i bordi, ogni fascia con un trattamento diverso (piena, retino Ben-Day a pois colorati, piena, tratteggio obliquo bianco, retino Ben-Day fine) e ombra piena fuori registro; dentro l'arco raggi pop a ventaglio e sole con retino Ben-Day che cresce verso il bordo; montagne con tratteggio obliquo nel lato in ombra e ombra sfalsata; ponte ad archi con pile tratteggiate; parasole a spicchi alterni pieni e a retino graduato; ombre piene fuori registro su ruote, valigia e cestino; linee di moto, stelle con ombra nera, scintille a quattro punte, gocce a contorno spesso, contorni neri spessi",
+  "rubric": "In viaggio",
+  "style": "classica",
+  "palettes": [
+    {
+      "BG": "#8ED6FF",
+      "DOT": "#3FA9F0",
+      "C1": "#FF3A3A",
+      "C2": "#FFD82B",
+      "C3": "#2A5BD7",
+      "INK": "#141018"
+    },
+    {
+      "BG": "#170A45",
+      "DOT": "#3B1A8C",
+      "C1": "#FF2D95",
+      "C2": "#C4FF2E",
+      "C3": "#00D4E6",
+      "INK": "#05030E"
+    },
+    {
+      "BG": "#FFB070",
+      "DOT": "#F2734A",
+      "C1": "#C8175A",
+      "C2": "#FFE35A",
+      "C3": "#6A2CA8",
+      "INK": "#2B0A1A"
+    }
+  ],
+  "caption": "Oggi parte una bicicletta che non ha bisogno di nessuno: pedala da sola sopra un ponte ad archi, con una ruota grande come un fiore e una piccola che le corre dietro. Sul sellino si apre un parasole a spicchi, nel cestino ballano tre frutti tondi e sul portapacchi viaggia una valigia a pois. Sopra la strada un arcobaleno enorme incornicia il sole come un portone sul cielo. Sotto, il fiume si arriccia e lancia gocce verso le montagne innevate: la meta è oltre l'arco.\n\nTre visioni dello stesso viaggio: mattino azzurro, notte al neon, tramonto di pesca.\n\n#popart #popartitaliana #illustrazione #arcobaleno #inviaggio"
+}
