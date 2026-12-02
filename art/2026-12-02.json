@@ -4,9 +4,35 @@
   "rubric": "Stagione e ricorrenze",
   "style": "pois",
   "palettes": [
-    {"BG": "#E6F3FF", "DOT": "#3F74FF", "C1": "#FF2F6D", "C2": "#FFD23F", "C3": "#7FE0D8", "INK": "#141020"},
-    {"BG": "#070A2A", "DOT": "#2E4DFF", "C1": "#22F0FF", "C2": "#FF2EA6", "C3": "#4A1FB8", "INK": "#010108"},
-    {"BG": "#FFDDBE", "DOT": "#E8465F", "C1": "#6A2FD6", "C2": "#FF9A1F", "C3": "#FFC94A", "INK": "#2A0B1A"}
+    {
+      "BG": "#E6F3FF",
+      "DOT": "#3F74FF",
+      "C1": "#FF2F6D",
+      "C2": "#FFD23F",
+      "C3": "#7FE0D8",
+      "INK": "#141020"
+    },
+    {
+      "BG": "#070A2A",
+      "DOT": "#2E4DFF",
+      "C1": "#22F0FF",
+      "C2": "#FF2EA6",
+      "C3": "#4A1FB8",
+      "INK": "#010108"
+    },
+    {
+      "BG": "#FFDDBE",
+      "DOT": "#E8465F",
+      "C1": "#6A2FD6",
+      "C2": "#FF9A1F",
+      "C3": "#FFC94A",
+      "INK": "#2A0B1A"
+    }
   ],
-  "caption": "Dicembre bussa con un fiocco di neve grande come una finestra. Ha sei bracci che si ramificano come piccoli alberi, una goccia a pois su ogni punta e un cuore esagonale che gira piano mentre scende. Intorno l'aria si riempie di fiori di punti, fiocchi più piccoli gli fanno da scorta e tre colline bianche aspettano di accoglierlo. È il primo invito dell'inverno a rallentare.\n\nTre visioni della stessa nevicata: mattino di ghiaccio, notte al neon, alba rosata sulla neve.\n\n#popart #popartitaliana #illustrazione #fioccodineve #inverno"
+  "caption": "Dicembre bussa con un fiocco di neve grande come una finestra. Ha sei bracci che si ramificano come piccoli alberi, una goccia a pois su ogni punta e un cuore esagonale che gira piano mentre scende. Intorno l'aria si riempie di fiori di punti, fiocchi più piccoli gli fanno da scorta e tre colline bianche aspettano di accoglierlo. È il primo invito dell'inverno a rallentare.\n\nTre visioni della stessa nevicata: mattino di ghiaccio, notte al neon, alba rosata sulla neve.\n\n#popart #popartitaliana #illustrazione #fioccodineve #inverno",
+  "published": {
+    "at": "2026-12-02T18:36:32+01:00",
+    "reel_execution": "ebbca929e1324ce7b87969ec856be809",
+    "make_execution": "9e65de0c4b9b4b548f94669dd2b022e7"
+  }
 }
