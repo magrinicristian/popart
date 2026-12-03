@@ -4,9 +4,35 @@
   "rubric": "In cucina",
   "style": "classica",
   "palettes": [
-    {"BG": "#FFF3D9", "DOT": "#FF9DBB", "C1": "#E8322F", "C2": "#FFC21A", "C3": "#2E9BDF", "INK": "#15121A"},
-    {"BG": "#120A2E", "DOT": "#3D22A0", "C1": "#FF2E88", "C2": "#FFE63B", "C3": "#19E3D0", "INK": "#050311"},
-    {"BG": "#CFE8F7", "DOT": "#86AEEA", "C1": "#3B3FB0", "C2": "#FF9F43", "C3": "#E2477E", "INK": "#1A1440"}
+    {
+      "BG": "#FFF3D9",
+      "DOT": "#FF9DBB",
+      "C1": "#E8322F",
+      "C2": "#FFC21A",
+      "C3": "#2E9BDF",
+      "INK": "#15121A"
+    },
+    {
+      "BG": "#120A2E",
+      "DOT": "#3D22A0",
+      "C1": "#FF2E88",
+      "C2": "#FFE63B",
+      "C3": "#19E3D0",
+      "INK": "#050311"
+    },
+    {
+      "BG": "#CFE8F7",
+      "DOT": "#86AEEA",
+      "C1": "#3B3FB0",
+      "C2": "#FF9F43",
+      "C3": "#E2477E",
+      "INK": "#1A1440"
+    }
   ],
-  "caption": "In questa cucina il brodo non sta fermo nella ciotola: sale in tre nastri di vapore che girano come scale a chiocciola. In cima a ciascuno un tortellino ha messo le ali e prende il volo, mentre le stelline di pastina restano a galleggiare di sotto. La ciotola si regge su tre zampette tonde e lascia cadere qualche goccia dorata. Dietro, la tovaglia a scacchi si gonfia come se anche lei avesse sentito il profumo.\n\nTre visioni della stessa ciotola: pranzo della domenica, cena di mezzanotte al neon, mattina di neve.\n\n#popart #popartitaliana #illustrazione #tortellini #incucina"
+  "caption": "In questa cucina il brodo non sta fermo nella ciotola: sale in tre nastri di vapore che girano come scale a chiocciola. In cima a ciascuno un tortellino ha messo le ali e prende il volo, mentre le stelline di pastina restano a galleggiare di sotto. La ciotola si regge su tre zampette tonde e lascia cadere qualche goccia dorata. Dietro, la tovaglia a scacchi si gonfia come se anche lei avesse sentito il profumo.\n\nTre visioni della stessa ciotola: pranzo della domenica, cena di mezzanotte al neon, mattina di neve.\n\n#popart #popartitaliana #illustrazione #tortellini #incucina",
+  "published": {
+    "at": "2026-12-03T18:35:29+01:00",
+    "reel_execution": "b8fc80e1e00d448eb2e3dd19ebd10ff2",
+    "make_execution": "fde71bad807f4bd3b022202d5445a52c"
+  }
 }
