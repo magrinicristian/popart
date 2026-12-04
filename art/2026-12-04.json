@@ -4,9 +4,35 @@
   "rubric": "Oggetti non reali e vintage",
   "style": "pois",
   "palettes": [
-    {"BG": "#FFD93B", "DOT": "#FF3B8D", "C1": "#FF5A1F", "C2": "#1FA6FF", "C3": "#FFF4DC", "INK": "#15101C"},
-    {"BG": "#0E0B2B", "DOT": "#3DF5FF", "C1": "#FF2FD1", "C2": "#6A2BFF", "C3": "#2A1F6E", "INK": "#000000"},
-    {"BG": "#FF8A3D", "DOT": "#8E1B4A", "C1": "#FFD23F", "C2": "#D6245A", "C3": "#FFE3C2", "INK": "#2A0B12"}
+    {
+      "BG": "#FFD93B",
+      "DOT": "#FF3B8D",
+      "C1": "#FF5A1F",
+      "C2": "#1FA6FF",
+      "C3": "#FFF4DC",
+      "INK": "#15101C"
+    },
+    {
+      "BG": "#0E0B2B",
+      "DOT": "#3DF5FF",
+      "C1": "#FF2FD1",
+      "C2": "#6A2BFF",
+      "C3": "#2A1F6E",
+      "INK": "#000000"
+    },
+    {
+      "BG": "#FF8A3D",
+      "DOT": "#8E1B4A",
+      "C1": "#FFD23F",
+      "C2": "#D6245A",
+      "C3": "#FFE3C2",
+      "INK": "#2A0B12"
+    }
   ],
-  "caption": "C'è un vecchio telefono che squilla in una stanza che non esiste. Ha la pancia a cupola coperta di pois, tre piedini a sfera e un disco con dodici fori tutti diversi, come se ogni numero avesse la sua voce. La cornetta riposa su due corna di lumaca e, a ogni squillo, dalle capsule escono anelli di pois. Il cavo a spirale non sta fermo: si srotola in una lunga onda e scappa fuori dal quadro, mentre lo sfondo vibra in onde a rombo.\n\nTre visioni della stessa chiamata: mattino giallo sole, notte neon, tramonto arancio.\n\n#popart #popartitaliana #illustrazione #vintage #telefono"
+  "caption": "C'è un vecchio telefono che squilla in una stanza che non esiste. Ha la pancia a cupola coperta di pois, tre piedini a sfera e un disco con dodici fori tutti diversi, come se ogni numero avesse la sua voce. La cornetta riposa su due corna di lumaca e, a ogni squillo, dalle capsule escono anelli di pois. Il cavo a spirale non sta fermo: si srotola in una lunga onda e scappa fuori dal quadro, mentre lo sfondo vibra in onde a rombo.\n\nTre visioni della stessa chiamata: mattino giallo sole, notte neon, tramonto arancio.\n\n#popart #popartitaliana #illustrazione #vintage #telefono",
+  "published": {
+    "at": "2026-12-04T18:34:25+01:00",
+    "reel_execution": "b800c2feaada48aa894edfef8a012c90",
+    "make_execution": "21a7e077b676488aa3b300cfc22ab047"
+  }
 }
