@@ -1,0 +1,33 @@
+{
+  "subject": "dirigibile immaginario a forma di pesce che naviga nel cielo: corpo affusolato a fasce con un grande occhio tondo sul muso, una pinna laterale a ventaglio, due timoni di coda a ventaglio e un'elica a quattro petali, che trascina sotto la pancia una gondola a barchetta con tre oblò tondi e una bandierina a coda di rondine, sopra una catena di montagne a denti di sega innevate e un lago a riccioli, tra nuvole a cuscino, stelle e un sole retinato",
+  "technique": "cielo a griglia sfalsata che alterna scintille bianche a quattro punte e dischi Ben-Day, entrambi più grandi in alto e più piccoli verso l'orizzonte come un firmamento che si avvicina; corpo del dirigibile a fasce verticali alternate piene e a retino Ben-Day sfalsato, pancia in tratteggio obliquo nero e riflesso bianco a pennellata; sole con retino bianco che cresce verso il bordo; montagne a denti di sega con tratteggio obliquo sul fianco in ombra e cime innevate a contorno spesso; lago a retino Ben-Day che cresce verso il basso con riccioli d'onda; ombre piene fuori registro su dirigibile, timoni, gondola, nuvole, sole e stelle; linee di moto, gocce a contorno spesso, contorni neri spessi",
+  "rubric": "In viaggio",
+  "style": "classica",
+  "palettes": [
+    {
+      "BG": "#7FD3FF",
+      "DOT": "#3E9EEB",
+      "C1": "#FF3B3B",
+      "C2": "#FFD62E",
+      "C3": "#2E55D6",
+      "INK": "#121018"
+    },
+    {
+      "BG": "#120A3A",
+      "DOT": "#36208A",
+      "C1": "#FF2E9A",
+      "C2": "#C8FF33",
+      "C3": "#00CFE0",
+      "INK": "#05030E"
+    },
+    {
+      "BG": "#FFA86B",
+      "DOT": "#EE6A45",
+      "C1": "#B8164F",
+      "C2": "#FFE45C",
+      "C3": "#5B2AA0",
+      "INK": "#2A0A18"
+    }
+  ],
+  "caption": "Oggi il viaggio si fa a nuoto, ma nel cielo: un dirigibile a forma di pesce apre il grande occhio tondo e scivola tra le stelle muovendo la pinna a ventaglio. Dietro, un'elica a quattro petali gira come un fiore al vento, mentre sotto la pancia dondola una gondola a barchetta con tre oblò accesi. Una bandierina a coda di rondine saluta le montagne innevate e il lago che si arriccia in onde. Il sole guarda dall'angolo, e nessuno sa dove andrà a posarsi stanotte.\n\nTre visioni dello stesso volo: mattino azzurro, notte al neon, tramonto di pesca.\n\n#popart #popartitaliana #illustrazione #dirigibile #inviaggio"
+}
