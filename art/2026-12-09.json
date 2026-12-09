@@ -4,9 +4,35 @@
   "rubric": "Stagione e ricorrenze",
   "style": "pois",
   "palettes": [
-    {"BG": "#FFF3D6", "DOT": "#FF3B5C", "C1": "#5EC8FF", "C2": "#1FBF6A", "C3": "#FFC21F", "INK": "#151022"},
-    {"BG": "#0A0B2E", "DOT": "#FF2EA6", "C1": "#3A1FC2", "C2": "#21F0C8", "C3": "#FFE53B", "INK": "#020108"},
-    {"BG": "#FFD2C2", "DOT": "#8A2BE2", "C1": "#FF8A3D", "C2": "#D9264E", "C3": "#FFE08A", "INK": "#2A0A18"}
+    {
+      "BG": "#FFF3D6",
+      "DOT": "#FF3B5C",
+      "C1": "#5EC8FF",
+      "C2": "#1FBF6A",
+      "C3": "#FFC21F",
+      "INK": "#151022"
+    },
+    {
+      "BG": "#0A0B2E",
+      "DOT": "#FF2EA6",
+      "C1": "#3A1FC2",
+      "C2": "#21F0C8",
+      "C3": "#FFE53B",
+      "INK": "#020108"
+    },
+    {
+      "BG": "#FFD2C2",
+      "DOT": "#8A2BE2",
+      "C1": "#FF8A3D",
+      "C2": "#D9264E",
+      "C3": "#FFE08A",
+      "INK": "#2A0A18"
+    }
   ],
-  "caption": "Dicembre si chiude dentro una sfera di vetro. Un alberello di tre cupole a pois aspetta in cima a una collinetta, mentre la neve gira a spirale e non tocca mai terra. Fuori, festoni di lucine pendono da un chiodo all'altro e il pattern continua oltre il bordo, come se tutta la stanza fosse addobbata. Basta scuoterlo per ricominciare la nevicata.\n\nTre visioni dello stesso globo: pomeriggio di vetrina, notte di lucine al neon e tramonto di zucchero.\n\n#popart #popartitaliana #illustrazione #dicembre #palladineve"
+  "caption": "Dicembre si chiude dentro una sfera di vetro. Un alberello di tre cupole a pois aspetta in cima a una collinetta, mentre la neve gira a spirale e non tocca mai terra. Fuori, festoni di lucine pendono da un chiodo all'altro e il pattern continua oltre il bordo, come se tutta la stanza fosse addobbata. Basta scuoterlo per ricominciare la nevicata.\n\nTre visioni dello stesso globo: pomeriggio di vetrina, notte di lucine al neon e tramonto di zucchero.\n\n#popart #popartitaliana #illustrazione #dicembre #palladineve",
+  "published": {
+    "at": "2026-12-09T18:36:27+01:00",
+    "reel_execution": "94a9d23c03c542c08a69a619cdb75b36",
+    "make_execution": "2a402cd658fd4d908bb66a2bbf5fea4d"
+  }
 }
