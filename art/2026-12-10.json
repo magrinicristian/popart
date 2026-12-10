@@ -4,9 +4,35 @@
   "rubric": "In cucina",
   "style": "classica+diff",
   "palettes": [
-    {"BG": "#8EE3F0", "DOT": "#52C3DC", "C1": "#FF3D5A", "C2": "#FFC93C", "C3": "#2F5BE0", "INK": "#14101A"},
-    {"BG": "#170C40", "DOT": "#3A1F8C", "C1": "#FF2E9A", "C2": "#FFD23F", "C3": "#00E0C6", "INK": "#05030E"},
-    {"BG": "#1E6A4A", "DOT": "#2F8C5F", "C1": "#E8213A", "C2": "#FFD54A", "C3": "#F4EBD0", "INK": "#0E1A12"}
+    {
+      "BG": "#8EE3F0",
+      "DOT": "#52C3DC",
+      "C1": "#FF3D5A",
+      "C2": "#FFC93C",
+      "C3": "#2F5BE0",
+      "INK": "#14101A"
+    },
+    {
+      "BG": "#170C40",
+      "DOT": "#3A1F8C",
+      "C1": "#FF2E9A",
+      "C2": "#FFD23F",
+      "C3": "#00E0C6",
+      "INK": "#05030E"
+    },
+    {
+      "BG": "#1E6A4A",
+      "DOT": "#2F8C5F",
+      "C1": "#E8213A",
+      "C2": "#FFD54A",
+      "C3": "#F4EBD0",
+      "INK": "#0E1A12"
+    }
   ],
-  "caption": "Oggi in cucina si taglia il dolce più alto di dicembre: un panettone immaginario a due cupole, impilate come una lanterna, con una ciliegia candita in cima. La glassa bianca cola a gocce lungo la crosta dorata, i canditi brillano come piccole gemme e il pirottino a pieghe lo tiene in piedi sul piatto. Ma il coltello è già passato: le fette scivolano a destra e a sinistra, come righe riscritte di una ricetta che cambia a ogni morso. Intorno, altri canditi volano via come coriandoli.\n\nTre visioni della stessa fetta: mattino azzurro, notte al neon, sera d'agrifoglio.\n\n#popart #popartitaliana #illustrazione #panettone #incucina"
+  "caption": "Oggi in cucina si taglia il dolce più alto di dicembre: un panettone immaginario a due cupole, impilate come una lanterna, con una ciliegia candita in cima. La glassa bianca cola a gocce lungo la crosta dorata, i canditi brillano come piccole gemme e il pirottino a pieghe lo tiene in piedi sul piatto. Ma il coltello è già passato: le fette scivolano a destra e a sinistra, come righe riscritte di una ricetta che cambia a ogni morso. Intorno, altri canditi volano via come coriandoli.\n\nTre visioni della stessa fetta: mattino azzurro, notte al neon, sera d'agrifoglio.\n\n#popart #popartitaliana #illustrazione #panettone #incucina",
+  "published": {
+    "at": "2026-12-10T18:32:54+01:00",
+    "reel_execution": "a10c10b2bf1743a599a25bf9f5dc4030",
+    "make_execution": "9b56240d3f824bef82df4d35461fe572"
+  }
 }
