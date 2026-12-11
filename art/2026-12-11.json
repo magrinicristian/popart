@@ -4,9 +4,35 @@
   "rubric": "Oggetti non reali e vintage",
   "style": "pois+albero",
   "palettes": [
-    {"BG": "#FFE04A", "DOT": "#FF6FA0", "C1": "#E5173A", "C2": "#1E5BFF", "C3": "#14B37A", "INK": "#121018"},
-    {"BG": "#0E0A2E", "DOT": "#3A2A92", "C1": "#FF2E88", "C2": "#2EF2FF", "C3": "#B6FF3B", "INK": "#050314"},
-    {"BG": "#F2843A", "DOT": "#B4321E", "C1": "#5A1A8C", "C2": "#FFD23F", "C3": "#1FA3A0", "INK": "#1A0E0A"}
+    {
+      "BG": "#FFE04A",
+      "DOT": "#FF6FA0",
+      "C1": "#E5173A",
+      "C2": "#1E5BFF",
+      "C3": "#14B37A",
+      "INK": "#121018"
+    },
+    {
+      "BG": "#0E0A2E",
+      "DOT": "#3A2A92",
+      "C1": "#FF2E88",
+      "C2": "#2EF2FF",
+      "C3": "#B6FF3B",
+      "INK": "#050314"
+    },
+    {
+      "BG": "#F2843A",
+      "DOT": "#B4321E",
+      "C1": "#5A1A8C",
+      "C2": "#FFD23F",
+      "C3": "#1FA3A0",
+      "INK": "#1A0E0A"
+    }
   ],
-  "caption": "Questo lampadario non ha bracci di ottone: ha rami. Dal globo a pois appeso alla catena nascono tre bracci, poi sei, poi dodici piccole lampadine tonde, ogni livello più piccolo e di un altro colore, come una famiglia che cresce verso il basso. Sotto ogni luce dondola una goccia di cristallo a pois, e al centro una fila di perle scende fino alla goccia più grande. Intorno, minuscoli alberi di punti si arrampicano dai bordi, attirati dalla luce.\n\nTre visioni dello stesso lampadario: pomeriggio limone, notte al neon, salotto al tramonto.\n\n#popart #popartitaliana #illustrazione #lampadario #vintage"
+  "caption": "Questo lampadario non ha bracci di ottone: ha rami. Dal globo a pois appeso alla catena nascono tre bracci, poi sei, poi dodici piccole lampadine tonde, ogni livello più piccolo e di un altro colore, come una famiglia che cresce verso il basso. Sotto ogni luce dondola una goccia di cristallo a pois, e al centro una fila di perle scende fino alla goccia più grande. Intorno, minuscoli alberi di punti si arrampicano dai bordi, attirati dalla luce.\n\nTre visioni dello stesso lampadario: pomeriggio limone, notte al neon, salotto al tramonto.\n\n#popart #popartitaliana #illustrazione #lampadario #vintage",
+  "published": {
+    "at": "2026-12-11T18:37:31+01:00",
+    "reel_execution": "b6393e320f99410e82df165c7a9a0bf7",
+    "make_execution": "16a630cbd06d483b92172e4db3044044"
+  }
 }
