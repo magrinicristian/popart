@@ -1,0 +1,12 @@
+{
+  "subject": "lampadario vintage immaginario appeso a una catena di anelli, i cui bracci non sono di ottone ma un albero di nodi: un globo a pois coronato di perline da cui si ramificano tre bracci, sei rami e dodici lampadine tonde che brillano con un alone di puntini, ognuna con una goccia di cristallo a pois appesa sotto, e al centro una fila di perle che scende fino a una grande goccia, davanti a un alone tondo",
+  "technique": "variante sorgente Albero: la struttura del lampadario è un albero a quattro livelli con radice nel globo appeso alla catena (raggio 62) e fattore di ramificazione 3-2-2, i nodi che si rimpiccioliscono a ogni livello (62, 42, 28, 18 px) e cambiano colore a ogni profondità (C1, C2, C3, bianco), uniti da archi spessi a curva quadratica che salgono come bracci di lampadario, con anima colorata dentro il contorno nero; ombra piena fuori registro sotto ogni nodo e ogni goccia; sullo sfondo otto piccoli alberi binari a tre livelli che entrano dai bordi e dagli angoli; campo di pois sfalsato con diametro che cresce allontanandosi dall'alone e pulsa a onde concentriche fino oltre i bordi; alone tondo con ombra fuori registro riempito da una rete infinita di piccoli archi a scaglia sfalsati; catena di anelli alternati vuoti e pieni; foglie-lampadine con corona di dieci puntini luminosi; gocce di cristallo a pois bianchi e colorati; contorni neri spessi",
+  "rubric": "Oggetti non reali e vintage",
+  "style": "pois+albero",
+  "palettes": [
+    {"BG": "#FFE04A", "DOT": "#FF6FA0", "C1": "#E5173A", "C2": "#1E5BFF", "C3": "#14B37A", "INK": "#121018"},
+    {"BG": "#0E0A2E", "DOT": "#3A2A92", "C1": "#FF2E88", "C2": "#2EF2FF", "C3": "#B6FF3B", "INK": "#050314"},
+    {"BG": "#F2843A", "DOT": "#B4321E", "C1": "#5A1A8C", "C2": "#FFD23F", "C3": "#1FA3A0", "INK": "#1A0E0A"}
+  ],
+  "caption": "Questo lampadario non ha bracci di ottone: ha rami. Dal globo a pois appeso alla catena nascono tre bracci, poi sei, poi dodici piccole lampadine tonde, ogni livello più piccolo e di un altro colore, come una famiglia che cresce verso il basso. Sotto ogni luce dondola una goccia di cristallo a pois, e al centro una fila di perle scende fino alla goccia più grande. Intorno, minuscoli alberi di punti si arrampicano dai bordi, attirati dalla luce.\n\nTre visioni dello stesso lampadario: pomeriggio limone, notte al neon, salotto al tramonto.\n\n#popart #popartitaliana #illustrazione #lampadario #vintage"
+}
