@@ -1,0 +1,33 @@
+{
+ "subject": "valigia da viaggio immaginaria su due ruote a fiore, con la maniglia ad arco, due cinghie con fibbia e un grande oblò al centro della pancia da cui si vede un paesaggio in miniatura: montagne innevate, un piccolo sole e una strada che serpeggia sulla collina; intorno aeroplanini di carta, nuvole tonde, gocce di pioggia e stelle",
+ "technique": "variante sorgente Diff a fasce di altezza alternata: la valigia è affettata in sei fasce orizzontali che alternano 120 e 70 px (spessa/sottile come righe lunghe e corte di una modifica), scivolate a destra e a sinistra di 30–44 px mentre la maniglia in alto e le ruote in basso restano ferme; ogni fascia è un clipPath rettangolare con un gruppo traslato, e le giunture sono segnate da fili tratteggiati a puntini; sfondo a righe da 46 px, con le fasce spostate a destra tinte nel colore di aggiunta e quelle a sinistra nel colore di rimozione, più cinque righe tinte sparse in alto e in basso; colonna-margine chiara filettata di nero sul lato sinistro, con marcatori a pillola pieni e ombreggiati, lunghi per le aggiunte e corti per le rimozioni; retino Ben-Day radiale i cui punti crescono allontanandosi dalla valigia, raggi pop bianchi trasparenti, grande sole a retino bianco crescente verso il basso con anello tratteggiato e ombra piena fuori registro; pancia della valigia a retino, tratteggio obliquo sul fianco in ombra, ombra fuori registro su corpo, oblò e ruote; paesaggio nell'oblò con cielo a retino e montagne a tratteggio; gocce, stelle e scintille a contorno spesso",
+ "rubric": "In viaggio",
+ "style": "classica+diff",
+ "palettes": [
+  {
+   "BG": "#BDEBFF",
+   "DOT": "#86D2F0",
+   "C1": "#FF4A3D",
+   "C2": "#FFD23F",
+   "C3": "#2B59D9",
+   "INK": "#15111C"
+  },
+  {
+   "BG": "#140A3A",
+   "DOT": "#33208A",
+   "C1": "#FF2FA0",
+   "C2": "#3DF5E0",
+   "C3": "#FFB800",
+   "INK": "#05030E"
+  },
+  {
+   "BG": "#FF9C5B",
+   "DOT": "#EE7038",
+   "C1": "#6A2BC2",
+   "C2": "#FFE45C",
+   "C3": "#E8264F",
+   "INK": "#1E0B1F"
+  }
+ ],
+ "caption": "Oggi si parte con una valigia che il viaggio ce l'ha già dentro. Al centro della pancia si apre un oblò, e oltre il vetro ci sono montagne innevate, un piccolo sole e una strada che serpeggia sulla collina. Rotola su due ruote a fiore, stretta da cinghie e fibbie, mentre gli aeroplanini di carta le fanno strada tra le nuvole. Ma qualcuno l'ha già rifatta tante volte: le fasce scivolano a destra e a sinistra, come un itinerario riscritto all'ultimo minuto.\n\nTre visioni della stessa partenza: mattino azzurro, notte al neon, tramonto d'albicocca.\n\n#popart #popartitaliana #illustrazione #valigia #inviaggio"
+}
