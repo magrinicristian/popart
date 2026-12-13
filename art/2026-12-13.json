@@ -1,0 +1,33 @@
+{
+  "subject": "palla di vischio immaginaria sospesa nel cielo d'inverno come una luna: un cespuglio sferico i cui rami sono un albero radiale di nodi che parte da un nocciolo centrale e si biforca in tutte le direzioni fino a quaranta bacche bianche, con venti lunghe foglie a pois che bucano il bordo del disco bianco punteggiato, circondato da una corona di anelli",
+  "technique": "variante sorgente Albero in versione radiale: la radice è il nocciolo al centro del disco (raggio 56, due giri di perline), il primo livello si apre a stella in cinque rami a 72 gradi, poi ogni nodo si biforca dimezzando l'angolo (36, 18, 9 gradi) per quattro livelli, 5-10-20-40 nodi disposti su cerchi concentrici a distanza 118, 208, 288, 348; i nodi si rimpiccioliscono (38, 27, 19, 13 px) e cambiano colore a ogni profondità (C2, C3, C1, bianco), gli archi sono curve quadratiche piegate tutte nello stesso verso così che la palla sembra girare, con contorno nero spesso e anima colorata che si assottiglia a ogni livello; le foglie del vischio sono venti lunghe gocce a pois bianchi innestate sul terzo livello, puntate verso l'esterno tra le due bacche di ogni nodo, che escono dal bordo del disco come raggi; ombra piena fuori registro sotto ogni nodo e sotto il disco; il disco bianco è riempito da una griglia sfalsata di pois che crescono dal centro verso il bordo; tutto intorno una corona di quaranta anelli vuoti alternati grandi e piccoli; sullo sfondo pois disposti su cerchi concentrici col diametro che ondeggia lungo ogni giro fino oltre i bordi, e undici piccoli alberi a tre livelli che entrano dai bordi; contorni neri spessi",
+  "rubric": "Piante, fiori e natura",
+  "style": "pois+albero",
+  "palettes": [
+    {
+      "BG": "#BDEBFF",
+      "DOT": "#2B6BFF",
+      "C1": "#E8173F",
+      "C2": "#14A44D",
+      "C3": "#FFC21A",
+      "INK": "#111111"
+    },
+    {
+      "BG": "#0B0726",
+      "DOT": "#3B2BFF",
+      "C1": "#FF2E9A",
+      "C2": "#3DFF8A",
+      "C3": "#00D5FF",
+      "INK": "#000000"
+    },
+    {
+      "BG": "#FF7A3D",
+      "DOT": "#B0201E",
+      "C1": "#5A1A8C",
+      "C2": "#1F8F5A",
+      "C3": "#FFD23F",
+      "INK": "#1A0A0A"
+    }
+  ],
+  "caption": "Nel cielo d'inverno è sorta una luna che non è una luna: è una palla di vischio. Dal nocciolo al centro partono cinque rami, che diventano dieci, poi venti, poi quaranta bacche bianche in fila sul bordo, ogni giro più piccolo e di un altro colore. Le foglie a pois bucano il cerchio come raggi, e tutto sembra girare piano. Intorno, piccoli cespugli di punti spuntano dai bordi, in attesa del loro turno di crescere.\n\nTre visioni dello stesso vischio: mattino di brina, notte al neon, tramonto di dicembre.\n\n#popart #popartitaliana #illustrazione #vischio #natura"
+}
