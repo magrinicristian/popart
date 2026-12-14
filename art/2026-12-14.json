@@ -1,0 +1,33 @@
+{
+  "subject": "clessidra immaginaria senza vetro né cornice, fatta di due lobi morbidi e gonfi uniti da una strozzatura sottile: al posto della sabbia, dalla strozzatura scorre un albero di nodi che si apre in due chiome speculari, una che sale nel lobo superiore e una che scende in quello inferiore, dove i pois caduti si ammucchiano come sabbia colorata",
+  "technique": "variante sorgente Albero in versione speculare a doppia chioma: la radice è un grande nodo nella strozzatura (raggio 46) e da lì partono due alberi binari opposti, uno verso il basso di quattro livelli (2-4-8-16 nodi, scarti orizzontali 135, 72, 40, 21 px) e uno verso l'alto di tre livelli (2-4-8 nodi); gli archi sono curve a gomito che scendono o salgono in verticale e poi piegano verso il figlio, con contorno nero spesso e anima nel colore del livello; i nodi si rimpiccioliscono (46, 33, 24, 17, 12 px) e cambiano colore a ogni profondità (C3, C2, bianco, C3, C2), i primi tre livelli con una pupilla a pois concentrico, tutti con ombra piena fuori registro; la sagoma a clessidra è calcolata come unione morbida di due ellissi e di una strozzatura gaussiana, con una lieve ondulazione organica del bordo, riempita a tinta piena con una griglia sfalsata di pois bianchi che crescono avvicinandosi alla strozzatura e ombra piena spostata; sul fondo del lobo inferiore un mucchio di centocinquanta pois contornati di tre colori e quattro diametri fa da sabbia; sullo sfondo una griglia di pois col diametro che ondeggia in cerchi concentrici attorno alla strozzatura e dieci piccoli alberi a quattro livelli che entrano dai bordi; contorni neri spessi",
+  "rubric": "forme non reali a pois",
+  "style": "pois+albero",
+  "palettes": [
+    {
+      "BG": "#FFE14D",
+      "DOT": "#FF4FA3",
+      "C1": "#1E5BFF",
+      "C2": "#FF3B2F",
+      "C3": "#23C26B",
+      "INK": "#111111"
+    },
+    {
+      "BG": "#0A0A2A",
+      "DOT": "#7A2BFF",
+      "C1": "#FF2E9A",
+      "C2": "#00F0FF",
+      "C3": "#C6FF00",
+      "INK": "#000000"
+    },
+    {
+      "BG": "#FF8C42",
+      "DOT": "#C2185B",
+      "C1": "#3A1C71",
+      "C2": "#FFD23F",
+      "C3": "#2EC4B6",
+      "INK": "#1A0A0A"
+    }
+  ],
+  "caption": "Una clessidra che non misura il tempo: non ha vetro, non ha cornice, solo due bolle morbide unite da un filo di vita. Al posto della sabbia, dalla strozzatura scorre un albero di punti che si divide e si divide ancora. Una chioma sale verso l'alto, l'altra scende e lascia cadere i suoi pois, che si ammucchiano sul fondo come sabbia colorata. Intorno, piccoli alberi spuntano dai bordi e aspettano il loro turno.\n\nTre visioni della stessa clessidra: mezzogiorno di sole, notte al neon, tramonto d'inverno.\n\n#popart #popartitaliana #illustrazione #pois #clessidra"
+}
