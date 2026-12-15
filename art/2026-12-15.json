@@ -1,0 +1,33 @@
+{
+ "subject": "volpe immaginaria seduta con quattro code a ventaglio dietro le spalle, ognuna a piuma con chevron chiari e punta bianca, orecchie a foglia con la nervatura, una piccola falce di luna sulla fronte, pancia bianca a onde e zampe a cuscinetto; dietro un grande sole tondo, intorno stelle, scintille e gocce",
+ "technique": "variante sorgente Diff a onda: la volpe è affettata in nove fasce orizzontali tutte da 64 px, a partire dal muso sotto gli occhi fino alle zampe, che scivolano alternativamente a destra e a sinistra con un'ampiezza che sale e scende come un'onda (34, 40, 45, 42, 36, 32, 40, 45, 30 px), mentre fronte, occhi e orecchie in alto e la base delle zampe in basso restano fermi; ogni fascia è un clipPath rettangolare con un gruppo traslato e le giunture sono segnate da cuciture a puntini radi solo all'altezza della volpe; sfondo a righe da 64 px allineate alle fasce, con le righe spostate a destra tinte nel colore di aggiunta e quelle a sinistra nel colore di rimozione, più sei righe tinte sparse sopra e sotto; colonna-margine a destra, velata di bianco e filettata di nero, con marcatori a pillola pieni e ombreggiati, lunghi per le aggiunte e corti per le rimozioni; retino Ben-Day radiale i cui punti crescono allontanandosi dal centro, diciotto raggi pop bianchi trasparenti, sole a retino bianco che si ingrossa verso il basso con anello tratteggiato e ombra piena fuori registro; code a piuma ruotate a ventaglio con chevron e punte bianche, ombra piena fuori registro su tutta la sagoma, retino bianco su corpo e testa, tratteggio obliquo sul fianco in ombra; stelle, scintille e gocce a contorno spesso con ombra",
+ "rubric": "Animali non reali",
+ "style": "classica+diff",
+ "palettes": [
+  {
+   "BG": "#FFF1D6",
+   "DOT": "#F2C27E",
+   "C1": "#FF6A1F",
+   "C2": "#FFD23F",
+   "C3": "#1FA3A8",
+   "INK": "#16121C"
+  },
+  {
+   "BG": "#100B30",
+   "DOT": "#2E2575",
+   "C1": "#FF3E9A",
+   "C2": "#45F0D6",
+   "C3": "#8B5CFF",
+   "INK": "#05030C"
+  },
+  {
+   "BG": "#C6E2FF",
+   "DOT": "#93BFEE",
+   "C1": "#E8373F",
+   "C2": "#FFB0CF",
+   "C3": "#2A46C4",
+   "INK": "#101226"
+  }
+ ],
+ "caption": "Nel bosco di dicembre si è seduta una volpe che non esiste. Ha quattro code aperte a ventaglio come una piuma di pavone, orecchie a foglia e una piccola falce di luna sulla fronte. Sta composta davanti a un grande sole tondo, con le zampe raccolte e la pancia bianca a onde. Ma ogni tanto si scompone: il suo corpo scivola a strisce, a destra e a sinistra, come una storia riscritta riga per riga.\n\nTre visioni della stessa volpe: mattino di miele, notte al neon, alba di ghiaccio.\n\n#popart #popartitaliana #illustrazione #volpe #animalifantastici"
+}
