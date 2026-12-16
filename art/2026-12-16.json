@@ -1,0 +1,33 @@
+{
+  "subject": "abete immaginario di metà dicembre fatto di tre balze morbide a festoni, piantato in un vaso a tronco di cono davanti a un grande alone tondo: al posto dei rami e delle decorazioni, un albero di nodi scende dalla punta e si apre a ventaglio fino alla base, mentre la neve a pois cade intorno e si posa in cumuli tondi",
+  "technique": "variante sorgente Albero rovesciata: la radice è il grande nodo in cima all'abete (raggio 50, al posto del puntale) e l'albero binario scende per quattro livelli (2-4-8-16 nodi, scarti orizzontali 135, 72, 40, 21 px, salti verticali regolari di 170 px), così che la sua chioma che si allarga verso il basso disegna da sola la sagoma del pino; gli archi sono curve a ramo che partono quasi orizzontali dal genitore e poi ricadono a piombo sul figlio, come rami carichi di neve, con contorno nero che si assottiglia a ogni livello e anima nel colore del livello; i nodi si rimpiccioliscono (50, 35, 25, 18, 12 px) e cambiano tinta a ogni profondità (C2, bianco, C1, C2, bianco), i primi tre con un occhio a pois concentrico, tutti con ombra piena fuori registro; sotto l'albero tre balze triangolari a festoni sovrapposte, a tinta piena con una griglia sfalsata di pois bianchi che crescono scendendo verso l'orlo; alle spalle un grande alone tondo coperto da una rete infinita di anelli bianchi; sfondo a pois col diametro che ondeggia in cerchi concentrici attorno al centro, dodici piccoli grafi ramificati che entrano da tutti i bordi, fiocchi di neve a pois bianchi contornati e cinque cumuli di neve tondi tempestati di pois colorati; vaso a pois con un bordo a perline; contorni neri spessi",
+  "rubric": "Stagione e ricorrenze",
+  "style": "pois+albero",
+  "palettes": [
+    {
+      "BG": "#9EE3FF",
+      "DOT": "#FFFFFF",
+      "C1": "#FFE14D",
+      "C2": "#FF2E4D",
+      "C3": "#12A150",
+      "INK": "#111111"
+    },
+    {
+      "BG": "#0B0B2E",
+      "DOT": "#3D2BFF",
+      "C1": "#FF2E9A",
+      "C2": "#FFE600",
+      "C3": "#00D9C0",
+      "INK": "#000000"
+    },
+    {
+      "BG": "#FF9E7A",
+      "DOT": "#FFD0BF",
+      "C1": "#6A1B9A",
+      "C2": "#FFD23F",
+      "C3": "#1E5BFF",
+      "INK": "#1A0A1A"
+    }
+  ],
+  "caption": "A metà dicembre spunta un abete che nessun bosco ha mai visto. Non ha rami né aghi: dalla punta scende un albero di pois che si divide e si divide ancora, finché la sua chioma diventa la forma stessa del pino. Ogni nodo è una pallina, ogni arco un ramo carico di neve. Intorno la neve cade a pois e si posa in cumuli tondi, pieni di coriandoli di colore.\n\nTre visioni dello stesso abete: mattina di neve, notte al neon, tramonto d'inverno.\n\n#popart #popartitaliana #illustrazione #pois #inverno"
+}
