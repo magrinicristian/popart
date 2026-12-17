@@ -4,9 +4,35 @@
  "rubric": "In cucina",
  "style": "classica+diff",
  "palettes": [
-  {"BG": "#FFF4DC", "DOT": "#F5CF8E", "C1": "#E8402E", "C2": "#FFC93C", "C3": "#3FA7E0", "INK": "#1A1414"},
-  {"BG": "#120A2A", "DOT": "#33206B", "C1": "#FF2E88", "C2": "#FFE14D", "C3": "#22D3C5", "INK": "#05030C"},
-  {"BG": "#FFD9C2", "DOT": "#F4A98A", "C1": "#B0174A", "C2": "#FF9A3C", "C3": "#6A3FB5", "INK": "#1E1020"}
+  {
+   "BG": "#FFF4DC",
+   "DOT": "#F5CF8E",
+   "C1": "#E8402E",
+   "C2": "#FFC93C",
+   "C3": "#3FA7E0",
+   "INK": "#1A1414"
+  },
+  {
+   "BG": "#120A2A",
+   "DOT": "#33206B",
+   "C1": "#FF2E88",
+   "C2": "#FFE14D",
+   "C3": "#22D3C5",
+   "INK": "#05030C"
+  },
+  {
+   "BG": "#FFD9C2",
+   "DOT": "#F4A98A",
+   "C1": "#B0174A",
+   "C2": "#FF9A3C",
+   "C3": "#6A3FB5",
+   "INK": "#1E1020"
+  }
  ],
- "caption": "In una cucina che non esiste si fa colazione con una torre di sette frittelle. In cima c'è un burro a forma di stella e una fragola a cuore, mentre lo sciroppo scende lungo i fianchi in rivoli lenti e spessi. Intorno galleggiano mirtilli giganti con la coroncina, come piccoli pianeti di zucchero. Ma la pila non sta mai ferma: più scende, più scivola a strisce, a destra e a sinistra, come una ricetta corretta riga dopo riga.\n\nTre visioni della stessa colazione: mattina di burro, notte al neon, tramonto di albicocca.\n\n#popart #popartitaliana #illustrazione #pancake #colazione"
+ "caption": "In una cucina che non esiste si fa colazione con una torre di sette frittelle. In cima c'è un burro a forma di stella e una fragola a cuore, mentre lo sciroppo scende lungo i fianchi in rivoli lenti e spessi. Intorno galleggiano mirtilli giganti con la coroncina, come piccoli pianeti di zucchero. Ma la pila non sta mai ferma: più scende, più scivola a strisce, a destra e a sinistra, come una ricetta corretta riga dopo riga.\n\nTre visioni della stessa colazione: mattina di burro, notte al neon, tramonto di albicocca.\n\n#popart #popartitaliana #illustrazione #pancake #colazione",
+ "published": {
+  "at": "2026-12-17T18:37:44+01:00",
+  "reel_execution": "4d846cc386c5450f83efcb26b1d36ff1",
+  "make_execution": "4f6a5124c2f8472c986fe8ec555f1617"
+ }
 }
