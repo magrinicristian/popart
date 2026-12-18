@@ -4,9 +4,35 @@
   "rubric": "Oggetti non reali e vintage",
   "style": "pois+albero",
   "palettes": [
-    {"BG": "#FFE9A8", "DOT": "#FFB347", "C1": "#1E6BFF", "C2": "#FF2E63", "C3": "#2EC4B6", "INK": "#111111"},
-    {"BG": "#0A0A23", "DOT": "#3A1C8C", "C1": "#FF2BD6", "C2": "#FFE500", "C3": "#00C2E0", "INK": "#000000"},
-    {"BG": "#FF7A59", "DOT": "#FFC2A8", "C1": "#4B1D7A", "C2": "#FFD23F", "C3": "#E0194B", "INK": "#1A0A12"}
+    {
+      "BG": "#FFE9A8",
+      "DOT": "#FFB347",
+      "C1": "#1E6BFF",
+      "C2": "#FF2E63",
+      "C3": "#2EC4B6",
+      "INK": "#111111"
+    },
+    {
+      "BG": "#0A0A23",
+      "DOT": "#3A1C8C",
+      "C1": "#FF2BD6",
+      "C2": "#FFE500",
+      "C3": "#00C2E0",
+      "INK": "#000000"
+    },
+    {
+      "BG": "#FF7A59",
+      "DOT": "#FFC2A8",
+      "C1": "#4B1D7A",
+      "C2": "#FFD23F",
+      "C3": "#E0194B",
+      "INK": "#1A0A12"
+    }
   ],
-  "caption": "Sul piattino a pois riposa una teiera che nessuna credenza ha mai custodito: pancia tonda, tre piedini a sfera, un beccuccio che si piega come il collo di un cigno. Quando l'acqua bolle, dal pomello non esce una nuvola qualsiasi. Il vapore cresce come un albero di nodi: si divide, si divide ancora, e ogni sbuffo diventa una pallina sempre più piccola. Intorno, i pois si allargano in cerchi come il profumo del tè nella stanza.\n\nTre visioni della stessa teiera: merenda di sole, notte al neon, tè al tramonto.\n\n#popart #popartitaliana #illustrazione #teiera #vintage"
+  "caption": "Sul piattino a pois riposa una teiera che nessuna credenza ha mai custodito: pancia tonda, tre piedini a sfera, un beccuccio che si piega come il collo di un cigno. Quando l'acqua bolle, dal pomello non esce una nuvola qualsiasi. Il vapore cresce come un albero di nodi: si divide, si divide ancora, e ogni sbuffo diventa una pallina sempre più piccola. Intorno, i pois si allargano in cerchi come il profumo del tè nella stanza.\n\nTre visioni della stessa teiera: merenda di sole, notte al neon, tè al tramonto.\n\n#popart #popartitaliana #illustrazione #teiera #vintage",
+  "published": {
+    "at": "2026-12-18T18:34:19+01:00",
+    "reel_execution": "df85684c69394ca6a1ceb8b6298d0520",
+    "make_execution": "e1c1b8989de747f69b6ca1ad5dcc1f94"
+  }
 }
