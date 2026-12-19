@@ -4,9 +4,35 @@
  "rubric": "In viaggio",
  "style": "classica+diff",
  "palettes": [
-  {"BG": "#DFF3FF", "DOT": "#A9D8F5", "C1": "#EE3B3B", "C2": "#FFD23F", "C3": "#2F8FD8", "INK": "#141428"},
-  {"BG": "#0D0B26", "DOT": "#2B2370", "C1": "#FF3D9A", "C2": "#F6F04A", "C3": "#21E0C8", "INK": "#04030E"},
-  {"BG": "#FFD0A8", "DOT": "#F59E74", "C1": "#B3183C", "C2": "#FFB238", "C3": "#5B3BA8", "INK": "#1E0F1C"}
+  {
+   "BG": "#DFF3FF",
+   "DOT": "#A9D8F5",
+   "C1": "#EE3B3B",
+   "C2": "#FFD23F",
+   "C3": "#2F8FD8",
+   "INK": "#141428"
+  },
+  {
+   "BG": "#0D0B26",
+   "DOT": "#2B2370",
+   "C1": "#FF3D9A",
+   "C2": "#F6F04A",
+   "C3": "#21E0C8",
+   "INK": "#04030E"
+  },
+  {
+   "BG": "#FFD0A8",
+   "DOT": "#F59E74",
+   "C1": "#B3183C",
+   "C2": "#FFB238",
+   "C3": "#5B3BA8",
+   "INK": "#1E0F1C"
+  }
  ],
- "caption": "Da un pianeta grande come un'aiuola parte un razzo da viaggio con la punta rossa e tre oblò tondi, come finestrini di un treno che ha deciso di salire. Sotto, la fiamma si apre a goccia e solleva nuvolette di fumo bianche e paffute. Intorno girano una piccola luna a falce, un pianetino con l'anello storto e stelle a quattro punte. Ma il razzo non è mai uguale a se stesso: la fusoliera scivola a strisce, a destra e a sinistra, come un itinerario riscritto riga dopo riga prima della partenza.\n\nTre visioni dello stesso decollo: alba celeste, notte al neon, tramonto marziano.\n\n#popart #popartitaliana #illustrazione #razzo #viaggio"
+ "caption": "Da un pianeta grande come un'aiuola parte un razzo da viaggio con la punta rossa e tre oblò tondi, come finestrini di un treno che ha deciso di salire. Sotto, la fiamma si apre a goccia e solleva nuvolette di fumo bianche e paffute. Intorno girano una piccola luna a falce, un pianetino con l'anello storto e stelle a quattro punte. Ma il razzo non è mai uguale a se stesso: la fusoliera scivola a strisce, a destra e a sinistra, come un itinerario riscritto riga dopo riga prima della partenza.\n\nTre visioni dello stesso decollo: alba celeste, notte al neon, tramonto marziano.\n\n#popart #popartitaliana #illustrazione #razzo #viaggio",
+ "published": {
+  "at": "2026-12-19T18:36:02+01:00",
+  "reel_execution": "33196f044bc24c568de1257aa5009e50",
+  "make_execution": "306aa51a20124c0fa768235f22ddbaf6"
+ }
 }
