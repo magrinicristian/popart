@@ -1,0 +1,33 @@
+{
+  "subject": "corallo a ventaglio immaginario che cresce su uno scoglio tondo in fondo al mare: un ventaglio di rami a nodi che si apre davanti a una grande luna d'acqua a pois, con la rete del ventaglio tesa tra i rami, bolle che salgono ai lati e un fondale a squame che continua oltre i bordi",
+  "technique": "variante sorgente Albero a ventaglio ternario: la radice è un nodo a bersaglio (raggio 48) piantato in cima allo scoglio, il primo livello si apre in tre rami a meno 46, zero e più 46 gradi, il secondo in tre figli per ramo (scarto 21 gradi) e gli ultimi due livelli si biforcano (10 e 8 gradi), per 1-3-9-18-36 nodi su distanze decrescenti 195, 150, 118, 92 px, poi l'intero albero è compresso in orizzontale per restare dentro la luna; i nodi si rimpiccioliscono (48, 36, 27, 20, 15 px) e cambiano tinta a ogni profondità (C2, C1, DOT, bianco, C2), i primi tre livelli con occhio concentrico a bersaglio, il terzo con un pois centrale, le foglie come polipi con una corona di sei puntini neri; gli archi sono curve quadratiche piegate alternativamente a destra e a sinistra con contorno nero che si assottiglia (30, 24, 18, 13 px) e anima nel colore del figlio, il tutto con ombra piena fuori registro; dietro i rami un settore circolare tagliato dalla luna e riempito da una rete infinita di piccoli archi sfalsati, come la membrana del ventaglio; la luna è un disco bianco con anelli concentrici di pois che crescono dal centro verso il bordo; scoglio a blob con pois bianchi che si rimpiccioliscono verso i margini; fondale ondulato coperto di squame ad arco con un pois bianco in ognuna; sfondo a pois sfalsati il cui diametro ondeggia in diagonale come la luce sott'acqua, con undici piccoli alberi binari a tre livelli che entrano dai bordi; bolle bianche con riflesso colorato; contorni neri spessi",
+  "rubric": "Piante, fiori e natura",
+  "style": "pois+albero",
+  "palettes": [
+    {
+      "BG": "#9FE6F5",
+      "DOT": "#1FA3C9",
+      "C1": "#FF4F6D",
+      "C2": "#FF8A1F",
+      "C3": "#FFD93B",
+      "INK": "#111111"
+    },
+    {
+      "BG": "#050B2E",
+      "DOT": "#2A3BD1",
+      "C1": "#FF2BD6",
+      "C2": "#00E5B0",
+      "C3": "#C6FF3A",
+      "INK": "#000000"
+    },
+    {
+      "BG": "#FF9E6B",
+      "DOT": "#D9433A",
+      "C1": "#6A1B9A",
+      "C2": "#0E8F8F",
+      "C3": "#FFE14D",
+      "INK": "#1A0A12"
+    }
+  ],
+  "caption": "In fondo al mare, su uno scoglio tondo, si apre un ventaglio che nessuno ha mai visto. Da un solo bottone partono tre rami, poi nove, poi diciotto, poi trentasei polipi sulla punta, ogni giro più piccolo e di un altro colore. Tra i rami è tesa una rete sottile di archi, come un merletto che respira con la corrente. Dietro, una grande luna d'acqua piena di pois fa da lanterna, e le bolle salgono piano verso la superficie.\n\nTre visioni dello stesso corallo: mare limpido di mezzogiorno, abisso luminoso di notte, tramonto sull'acqua.\n\n#popart #popartitaliana #illustrazione #corallo #natura"
+}
