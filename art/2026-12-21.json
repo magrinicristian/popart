@@ -1,0 +1,33 @@
+{
+  "subject": "fiamma immaginaria morbida a tre lingue gonfie, la centrale più alta e le laterali piegate verso l'esterno, che arde ferma e senza fumo posata su un grande cuscino ovale a pois: dentro la fiamma, al posto del fuoco, cresce un albero di nodi che sale dalla base e si divide nelle tre lingue",
+  "technique": "variante sorgente Albero ascendente a tre lingue con ramificazione 3-3-2: la radice è un nodo a bersaglio alla base della fiamma (raggio 50), il primo livello si apre in tre nodi (raggio 34), uno per lingua; ogni ramo punta verso la punta della propria lingua e si divide in tre figli (raggio 23) con il figlio centrale più lungo dei laterali (240 contro 185 px, scarto di 0,34 radianti), poi ogni nodo si biforca in due foglie (raggio 15) riorientate verso la punta, così che le 18 foglie risalgono le lingue come scintille; i nodi si rimpiccioliscono e cambiano colore a ogni profondità (C3, C2, bianco, C3), i primi due livelli con due anelli concentrici, il terzo con un pois centrale, tutti con ombra piena fuori registro; gli archi sono curve quadratiche che salgono in verticale e poi piegano, con contorno nero che si assottiglia a ogni livello e anima nel colore del livello; la sagoma della fiamma è un tracciato di curve di Bézier a tinta piena con una griglia sfalsata di pois che ingrandiscono scendendo verso la base e ombra piena spostata; il cuscino è un'ellisse con file di pois bianchi che crescono verso il centro; lo sfondo è una rete infinita di anelli sovrapposti su griglia esagonale, con pois pieni negli interstizi che crescono allontanandosi dalla fiamma, e dieci piccoli alberi binari a tre livelli che entrano dai bordi; contorni neri spessi",
+  "rubric": "forme non reali a pois",
+  "style": "pois+albero",
+  "palettes": [
+    {
+      "BG": "#FFE7F2",
+      "DOT": "#FF5FA8",
+      "C1": "#FF7A1A",
+      "C2": "#1E4BFF",
+      "C3": "#FFD60A",
+      "INK": "#111111"
+    },
+    {
+      "BG": "#0B0726",
+      "DOT": "#5B2BD9",
+      "C1": "#00E5FF",
+      "C2": "#FF2BB0",
+      "C3": "#C8FF2E",
+      "INK": "#000000"
+    },
+    {
+      "BG": "#FFB347",
+      "DOT": "#E0457B",
+      "C1": "#7A1FA2",
+      "C2": "#13C4A3",
+      "C3": "#FFF04A",
+      "INK": "#1A0A0A"
+    }
+  ],
+  "caption": "Una fiamma che non brucia e non fa fumo: tre lingue morbide e gonfie, posate su un cuscino a pois come un soprammobile acceso. Dentro, al posto del fuoco, sale un albero di punti che nasce da un solo seme alla base. Si divide in tre, poi ancora in tre, poi in due, finché le sue foglie salgono nelle lingue come scintille ferme. Intorno, una rete di anelli senza fine e piccoli alberi che entrano dai bordi.\n\nTre visioni della stessa fiamma: mattina rosa, notte al neon, tramonto d'inverno.\n\n#popart #popartitaliana #illustrazione #pois #fiamma"
+}
