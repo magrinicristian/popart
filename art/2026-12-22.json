@@ -4,9 +4,35 @@
  "rubric": "Animali non reali",
  "style": "classica+diff",
  "palettes": [
-  {"BG": "#FFF3D1", "DOT": "#F6CD86", "C1": "#22A86B", "C2": "#FFC93C", "C3": "#FF6B4A", "INK": "#17131F"},
-  {"BG": "#0E0A2C", "DOT": "#2C2470", "C1": "#2DE2C4", "C2": "#FF3FA0", "C3": "#9B6BFF", "INK": "#050310"},
-  {"BG": "#FFC9B0", "DOT": "#F49A7A", "C1": "#3A4FD0", "C2": "#FFE45C", "C3": "#D62C5A", "INK": "#1D0E1E"}
+  {
+   "BG": "#FFF3D1",
+   "DOT": "#F6CD86",
+   "C1": "#22A86B",
+   "C2": "#FFC93C",
+   "C3": "#FF6B4A",
+   "INK": "#17131F"
+  },
+  {
+   "BG": "#0E0A2C",
+   "DOT": "#2C2470",
+   "C1": "#2DE2C4",
+   "C2": "#FF3FA0",
+   "C3": "#9B6BFF",
+   "INK": "#050310"
+  },
+  {
+   "BG": "#FFC9B0",
+   "DOT": "#F49A7A",
+   "C1": "#3A4FD0",
+   "C2": "#FFE45C",
+   "C3": "#D62C5A",
+   "INK": "#1D0E1E"
+  }
  ],
- "caption": "Sotto un sole grande come una casa cammina una tartaruga che non esiste. Porta sulla schiena una cupola di scaglie a esagoni e, in cima, un ciuffo di tre fiori che dondolano a ogni passo. Allunga il collo a soffietto, sorride e non ha nessuna fretta. Ma a tratti la sua storia si riscrive: il corpo scivola a strisce, a destra e a sinistra, tutto intorno a una riga che resta ferma.\n\nTre visioni della stessa tartaruga: mattino di prato, notte al neon, tramonto di laguna.\n\n#popart #popartitaliana #illustrazione #tartaruga #animalifantastici"
+ "caption": "Sotto un sole grande come una casa cammina una tartaruga che non esiste. Porta sulla schiena una cupola di scaglie a esagoni e, in cima, un ciuffo di tre fiori che dondolano a ogni passo. Allunga il collo a soffietto, sorride e non ha nessuna fretta. Ma a tratti la sua storia si riscrive: il corpo scivola a strisce, a destra e a sinistra, tutto intorno a una riga che resta ferma.\n\nTre visioni della stessa tartaruga: mattino di prato, notte al neon, tramonto di laguna.\n\n#popart #popartitaliana #illustrazione #tartaruga #animalifantastici",
+ "published": {
+  "at": "2026-12-22T18:35:46+01:00",
+  "reel_execution": "aec0fb9dac6644a8b2e0ffd939a45861",
+  "make_execution": "6175875b4abf48c08276b6f586b38423"
+ }
 }
