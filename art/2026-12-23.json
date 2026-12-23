@@ -1,0 +1,12 @@
+{
+ "subject": "pacco regalo immaginario della vigilia di Natale appena aperto, con la scatola coperta di pois bianchi e un nastro a croce punteggiato: dalla bocca della scatola non esce un dono ma un albero di nodi che si apre a ventaglio e spinge in alto il coperchio, che fluttua inclinato con un grande fiocco a due anelli a pois; le foglie dell'albero sono piccole palline di Natale con il gancio, davanti a un grande alone tondo a retino",
+ "technique": "variante sorgente Albero a esplosione dal basso: la radice è un grande pois annidato proprio nella bocca nera della scatola e l'albero cresce verso l'alto in cinque livelli di profondità con ramificazione binaria (1, 2, 4, 8, 16 nodi), con raggi che calano da 44 a 15 px e archi a curva quadratica il cui spessore cala da 22 a 8 px; ogni arco ha un'anima colorata sottile nella tinta del livello di partenza e i colori dei nodi cambiano a ogni livello (oro, rosso, azzurro, bianco, oro); i nodi grandi hanno un anello tratteggiato e un pois centrale, i più piccoli sono palline di Natale con il gancio, tutti con ombra piena e punto di luce; per la prima volta lo sfondo è una rete di piccoli archi a scaglia sfalsati su tutta la tela, punteggiata di pois a contorno di cinque diametri diversi, con otto piccoli grafi a cinque nodi che entrano dai bordi; alone tondo velato di bianco con retino che si ingrossa verso il bordo e anello a puntini; scatola e coperchio a pois bianchi alternati in tre diametri, nastro con pois rossi in fila, tratteggio obliquo sul lato in ombra, contorni neri spessi",
+ "rubric": "Stagione e ricorrenze",
+ "style": "pois+albero",
+ "palettes": [
+  {"BG": "#FFF1D6", "DOT": "#F2C98A", "C1": "#E3262E", "C2": "#FFC629", "C3": "#2BA6DE", "INK": "#1A1212"},
+  {"BG": "#0B1430", "DOT": "#23356E", "C1": "#FF2E7E", "C2": "#FFE84A", "C3": "#2EF0C8", "INK": "#04060F"},
+  {"BG": "#DDF2E4", "DOT": "#9ED3B3", "C1": "#0F7A4A", "C2": "#E8463A", "C3": "#F2A93B", "INK": "#10201A"}
+ ],
+ "caption": "La sera della vigilia un pacco regalo si apre da solo. Dentro non c'è un dono qualunque, ma un albero di pois che cresce ramo dopo ramo, sempre più fitto e sempre più piccolo. Spinge in alto il coperchio con il suo fiocco, e alle punte dei rami si accendono tante palline di Natale. Intorno tutto si moltiplica: archi, pois e piccole costellazioni che scappano oltre i bordi.\n\nTre visioni dello stesso regalo: mattina di carta dorata, notte al neon, vigilia di agrifoglio.\n\n#popart #popartitaliana #illustrazione #natale #regalo"
+}
