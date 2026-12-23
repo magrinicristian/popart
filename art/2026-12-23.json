@@ -4,9 +4,35 @@
  "rubric": "Stagione e ricorrenze",
  "style": "pois+albero",
  "palettes": [
-  {"BG": "#FFF1D6", "DOT": "#F2C98A", "C1": "#E3262E", "C2": "#FFC629", "C3": "#2BA6DE", "INK": "#1A1212"},
-  {"BG": "#0B1430", "DOT": "#23356E", "C1": "#FF2E7E", "C2": "#FFE84A", "C3": "#2EF0C8", "INK": "#04060F"},
-  {"BG": "#DDF2E4", "DOT": "#9ED3B3", "C1": "#0F7A4A", "C2": "#E8463A", "C3": "#F2A93B", "INK": "#10201A"}
+  {
+   "BG": "#FFF1D6",
+   "DOT": "#F2C98A",
+   "C1": "#E3262E",
+   "C2": "#FFC629",
+   "C3": "#2BA6DE",
+   "INK": "#1A1212"
+  },
+  {
+   "BG": "#0B1430",
+   "DOT": "#23356E",
+   "C1": "#FF2E7E",
+   "C2": "#FFE84A",
+   "C3": "#2EF0C8",
+   "INK": "#04060F"
+  },
+  {
+   "BG": "#DDF2E4",
+   "DOT": "#9ED3B3",
+   "C1": "#0F7A4A",
+   "C2": "#E8463A",
+   "C3": "#F2A93B",
+   "INK": "#10201A"
+  }
  ],
- "caption": "La sera della vigilia un pacco regalo si apre da solo. Dentro non c'è un dono qualunque, ma un albero di pois che cresce ramo dopo ramo, sempre più fitto e sempre più piccolo. Spinge in alto il coperchio con il suo fiocco, e alle punte dei rami si accendono tante palline di Natale. Intorno tutto si moltiplica: archi, pois e piccole costellazioni che scappano oltre i bordi.\n\nTre visioni dello stesso regalo: mattina di carta dorata, notte al neon, vigilia di agrifoglio.\n\n#popart #popartitaliana #illustrazione #natale #regalo"
+ "caption": "La sera della vigilia un pacco regalo si apre da solo. Dentro non c'è un dono qualunque, ma un albero di pois che cresce ramo dopo ramo, sempre più fitto e sempre più piccolo. Spinge in alto il coperchio con il suo fiocco, e alle punte dei rami si accendono tante palline di Natale. Intorno tutto si moltiplica: archi, pois e piccole costellazioni che scappano oltre i bordi.\n\nTre visioni dello stesso regalo: mattina di carta dorata, notte al neon, vigilia di agrifoglio.\n\n#popart #popartitaliana #illustrazione #natale #regalo",
+ "published": {
+  "at": "2026-12-23T18:34:47+01:00",
+  "reel_execution": "de73981254914f3db2fc2eeafd3bfd0e",
+  "make_execution": "32489aa8b30a4819bb3bca7bf3b7f1cd"
+ }
 }
