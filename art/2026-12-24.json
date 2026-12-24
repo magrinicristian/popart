@@ -4,9 +4,35 @@
  "rubric": "Stagione e ricorrenze — Natale (giovedì, In cucina)",
  "style": "classica+diff",
  "palettes": [
-  {"BG": "#FFF4D6", "DOT": "#F5C98A", "C1": "#E2283A", "C2": "#FFC530", "C3": "#1FA463", "INK": "#1A1220"},
-  {"BG": "#0B0F2E", "DOT": "#23306E", "C1": "#FF3D8B", "C2": "#FFE14D", "C3": "#21E0C0", "INK": "#04050F"},
-  {"BG": "#CFE6F2", "DOT": "#94C3DC", "C1": "#B8233F", "C2": "#F2A93B", "C3": "#2E6B5A", "INK": "#141A26"}
+  {
+   "BG": "#FFF4D6",
+   "DOT": "#F5C98A",
+   "C1": "#E2283A",
+   "C2": "#FFC530",
+   "C3": "#1FA463",
+   "INK": "#1A1220"
+  },
+  {
+   "BG": "#0B0F2E",
+   "DOT": "#23306E",
+   "C1": "#FF3D8B",
+   "C2": "#FFE14D",
+   "C3": "#21E0C0",
+   "INK": "#04050F"
+  },
+  {
+   "BG": "#CFE6F2",
+   "DOT": "#94C3DC",
+   "C1": "#B8233F",
+   "C2": "#F2A93B",
+   "C3": "#2E6B5A",
+   "INK": "#141A26"
+  }
  ],
- "caption": "È la vigilia, e in cucina è comparsa una tazza che suona come una campana. Dentro c'è cioccolata calda che trabocca a gocce, sopra una montagna di panna a spirale con un bastoncino di zucchero piantato di sbieco. Due biscotti a stella aspettano sul piattino, mentre il vapore sale a riccioli verso una stella enorme. Ma la ricetta si sta ancora riscrivendo: la tazza scivola a strisce, avanti e indietro, come un dolce che non è ancora deciso.\n\nTre visioni della stessa tazza: pomeriggio di festa, notte al neon, mattina di neve.\n\n#popart #popartitaliana #illustrazione #natale #cioccolatacalda"
+ "caption": "È la vigilia, e in cucina è comparsa una tazza che suona come una campana. Dentro c'è cioccolata calda che trabocca a gocce, sopra una montagna di panna a spirale con un bastoncino di zucchero piantato di sbieco. Due biscotti a stella aspettano sul piattino, mentre il vapore sale a riccioli verso una stella enorme. Ma la ricetta si sta ancora riscrivendo: la tazza scivola a strisce, avanti e indietro, come un dolce che non è ancora deciso.\n\nTre visioni della stessa tazza: pomeriggio di festa, notte al neon, mattina di neve.\n\n#popart #popartitaliana #illustrazione #natale #cioccolatacalda",
+ "published": {
+  "at": "2026-12-24T18:34:31+01:00",
+  "reel_execution": "dad8ef7179d94821964d1320e23e4041",
+  "make_execution": "4a274c75909e46ecbac0b4100ab1c0cf"
+ }
 }
