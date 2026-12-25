@@ -4,9 +4,35 @@
  "rubric": "Stagione e ricorrenze — Natale (venerdì, Oggetti non reali e vintage)",
  "style": "pois+albero",
  "palettes": [
-  {"BG": "#EAF6FF", "DOT": "#A9D3F2", "C1": "#E3262E", "C2": "#FFC629", "C3": "#1E9E5A", "INK": "#141420"},
-  {"BG": "#120A2E", "DOT": "#3A2A7A", "C1": "#FF3D8B", "C2": "#FFE94A", "C3": "#31F2D0", "INK": "#05030F"},
-  {"BG": "#FFD9C2", "DOT": "#F29A7A", "C1": "#8A1F5C", "C2": "#FFF06A", "C3": "#2E5FA8", "INK": "#2A0F14"}
+  {
+   "BG": "#EAF6FF",
+   "DOT": "#A9D3F2",
+   "C1": "#E3262E",
+   "C2": "#FFC629",
+   "C3": "#1E9E5A",
+   "INK": "#141420"
+  },
+  {
+   "BG": "#120A2E",
+   "DOT": "#3A2A7A",
+   "C1": "#FF3D8B",
+   "C2": "#FFE94A",
+   "C3": "#31F2D0",
+   "INK": "#05030F"
+  },
+  {
+   "BG": "#FFD9C2",
+   "DOT": "#F29A7A",
+   "C1": "#8A1F5C",
+   "C2": "#FFF06A",
+   "C3": "#2E5FA8",
+   "INK": "#2A0F14"
+  }
  ],
- "caption": "La notte di Natale una cometa si ferma sopra le colline. Non lascia una scia di luce, ma un albero di pois che si ramifica e si apre a ventaglio, nodo dopo nodo, sempre più piccolo man mano che scende verso la neve. Intorno il cielo gira in una spirale di punti che non finisce mai, e piccole costellazioni scappano oltre i bordi. Al centro della stella, un occhio dorato veglia sulla festa.\n\nTre visioni della stessa notte: alba di neve, Natale al neon, tramonto di brace.\n\n#popart #popartitaliana #illustrazione #natale #cometa"
+ "caption": "La notte di Natale una cometa si ferma sopra le colline. Non lascia una scia di luce, ma un albero di pois che si ramifica e si apre a ventaglio, nodo dopo nodo, sempre più piccolo man mano che scende verso la neve. Intorno il cielo gira in una spirale di punti che non finisce mai, e piccole costellazioni scappano oltre i bordi. Al centro della stella, un occhio dorato veglia sulla festa.\n\nTre visioni della stessa notte: alba di neve, Natale al neon, tramonto di brace.\n\n#popart #popartitaliana #illustrazione #natale #cometa",
+ "published": {
+  "at": "2026-12-25T18:35:08+01:00",
+  "reel_execution": "8753589d7a564a319fe0358e4d26f6d8",
+  "make_execution": "cbd9438a671b403db9b716c1cb667944"
+ }
 }
