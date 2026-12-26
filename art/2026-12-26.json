@@ -4,9 +4,35 @@
  "rubric": "Stagione e ricorrenze — Natale, Santo Stefano (sabato, In viaggio)",
  "style": "classica+diff",
  "palettes": [
-  {"BG": "#BFE6FF", "DOT": "#8CCBF0", "C1": "#E8243C", "C2": "#FFC93C", "C3": "#17A562", "INK": "#151826"},
-  {"BG": "#120A33", "DOT": "#2E1F70", "C1": "#FF3FA4", "C2": "#FFF04A", "C3": "#29F0C8", "INK": "#05030F"},
-  {"BG": "#FFB38A", "DOT": "#F48A6A", "C1": "#9E1F4A", "C2": "#FFE08A", "C3": "#2D6E7E", "INK": "#22121C"}
+  {
+   "BG": "#BFE6FF",
+   "DOT": "#8CCBF0",
+   "C1": "#E8243C",
+   "C2": "#FFC93C",
+   "C3": "#17A562",
+   "INK": "#151826"
+  },
+  {
+   "BG": "#120A33",
+   "DOT": "#2E1F70",
+   "C1": "#FF3FA4",
+   "C2": "#FFF04A",
+   "C3": "#29F0C8",
+   "INK": "#05030F"
+  },
+  {
+   "BG": "#FFB38A",
+   "DOT": "#F48A6A",
+   "C1": "#9E1F4A",
+   "C2": "#FFE08A",
+   "C3": "#2D6E7E",
+   "INK": "#22121C"
+  }
  ],
- "caption": "Santo Stefano, il giorno delle visite: una slitta rossa parte da sola sulla neve, con la prua arrotolata come un ricciolo e una lanterna accesa in punta. Nel sedile viaggiano tre pacchi impilati e un piccolo abete con la stella, avanzati dalla festa e pronti per un'altra casa. Dietro c'è una luna enorme, davanti solo colline bianche. Ma il viaggio si sta ancora riscrivendo: la slitta scorre a strisce, un po' tolta e un po' rimessa, come un itinerario corretto all'ultimo momento.\n\nTre visioni dello stesso viaggio: mattina di sole sulla neve, notte al neon, tramonto d'inverno.\n\n#popart #popartitaliana #illustrazione #santostefano #slitta"
+ "caption": "Santo Stefano, il giorno delle visite: una slitta rossa parte da sola sulla neve, con la prua arrotolata come un ricciolo e una lanterna accesa in punta. Nel sedile viaggiano tre pacchi impilati e un piccolo abete con la stella, avanzati dalla festa e pronti per un'altra casa. Dietro c'è una luna enorme, davanti solo colline bianche. Ma il viaggio si sta ancora riscrivendo: la slitta scorre a strisce, un po' tolta e un po' rimessa, come un itinerario corretto all'ultimo momento.\n\nTre visioni dello stesso viaggio: mattina di sole sulla neve, notte al neon, tramonto d'inverno.\n\n#popart #popartitaliana #illustrazione #santostefano #slitta",
+ "published": {
+  "at": "2026-12-26T18:36:06+01:00",
+  "reel_execution": "ce72e4d6358c481daf7c6edb2ae91ee3",
+  "make_execution": "e676769e9b5140f09fb7f2370a35d524"
+ }
 }
