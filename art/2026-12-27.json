@@ -1,0 +1,33 @@
+{
+  "subject": "bonsai immaginario a nuvole in un vaso basso a pois su quattro piedini, il cui tronco è un albero di nodi che sale da una collinetta di muschio e si apre in una chioma di cuscini verdi ricamati di pois, con bacche tonde sulla punta di ogni rametto, davanti a una grande luna bianca tessuta di piccoli archi e a un campo di pois che pulsa a cerchi concentrici",
+  "technique": "variante sorgente Albero a bonsai: la radice è un nodo a rosone (raggio 46) piantato nel muschio al centro del vaso, il tronco si sdoppia in due rami gemelli (meno 20 e più 18 gradi) lunghi 300 px, ognuno si apre a tre (meno 32, zero, più 30 gradi) e poi due volte a due (scarti di 26/24 e 22/20 gradi), per 1-2-6-12-24 nodi su distanze decrescenti 300, 190, 125, 86 px compresse in orizzontale all'88 per cento; i nodi si rimpiccioliscono (46, 35, 27, 20, 14 px) e cambiano tinta a ogni livello (C1, DOT, C3, bianco, C1): i primi due con una corona di pois a rosone, il terzo con un bottone centrale, il quarto con un pois pieno, le foglie come bacche lucide con riflesso; gli archi sono curve quadratiche piegate alternativamente con contorno nero (34, 27, 20, 14 px più 14 di bordo) e anima nel colore del figlio, punteggiata da pois neri sempre più piccoli; attorno a ogni nodo del quarto livello un cuscino di nuvola fatto di cerchi fusi con contorno unico e ombra piena, ricamato da anelli ellittici di pois bianchi che si rimpiccioliscono verso il bordo, così i dodici cuscini formano la chioma; dietro, una grande luna bianca coperta da una rete infinita di piccoli archi sfalsati il cui tratto si assottiglia verso il bordo; sfondo a pois sfalsati il cui diametro pulsa in cerchi concentrici attorno alla luna, con dieci piccoli alberi binari a tre livelli che entrano dai bordi; vaso basso a trapezio con orlo a pillola e pois bianchi che ondeggiano di diametro, collinetta di muschio a pois; contorni neri spessi",
+  "rubric": "Piante, fiori e natura",
+  "style": "pois+albero",
+  "palettes": [
+    {
+      "BG": "#FFE9A8",
+      "DOT": "#FF7A59",
+      "C1": "#E8364F",
+      "C2": "#2DB66B",
+      "C3": "#FFC21A",
+      "INK": "#111111"
+    },
+    {
+      "BG": "#0B0630",
+      "DOT": "#5B2BE0",
+      "C1": "#FF2E88",
+      "C2": "#19E0A0",
+      "C3": "#FFE600",
+      "INK": "#000000"
+    },
+    {
+      "BG": "#FF9466",
+      "DOT": "#C2185B",
+      "C1": "#3D1A78",
+      "C2": "#2E9E8F",
+      "C3": "#FFE17A",
+      "INK": "#1B0B2E"
+    }
+  ],
+  "caption": "In un vaso basso pieno di pois cresce un bonsai che nessun giardiniere ha mai potato. Da un solo bottone nel muschio partono due tronchi gemelli, poi sei rami, poi dodici, e ogni rametto finisce in una bacca lucida, ogni giro più piccolo e di un altro colore. La chioma è fatta di nuvole verdi ricamate di puntini, posate sui rami come cuscini. Dietro, una luna bianca tessuta di piccoli archi tiene il tempo, mentre intorno i pois pulsano a cerchi come un respiro lento.\n\nTre visioni dello stesso bonsai: mattino di sole, notte al neon, tramonto d'inverno.\n\n#popart #popartitaliana #illustrazione #bonsai #natura"
+}
