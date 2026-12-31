@@ -1,48 +1,33 @@
 # Procedura quotidiana — pop art su Instagram @magrinicristian
 
-Ogni giorno alle 18:30 circa (Europe/Rome) Claude inventa una nuova pop art, la rende in 3 visioni e la pubblica su Instagram tramite Make come **carosello** delle 3 visioni. Dal 2026-12-31 il Reel non si crea e non si pubblica più.
+Ogni giorno alle 18:30 circa (Europe/Rome) Claude inventa una nuova pop art e la pubblica su Instagram tramite Make come **carosello di 3 immagini che formano un panorama continuo**. Dal 2026-12-31 niente Reel, rubriche settimanali, ricorrenze obbligate, alberi di nodi, fasce sfalsate e contorni neri spessi.
 
-## Rubriche settimanali (dal 2026-10-23)
-Il giorno della settimana (Europe/Rome) decide tema e stile:
+## Stile (dal 2026-12-31)
+- **Direzione:** surreale e onirica, in un futuro cyberpunk immaginario. Ogni opera ha almeno un'idea impossibile e leggibile subito (gravità invertita, scale assurde, interni ed esterni scambiati, edifici che si comportano da altro).
+- **Soggetti:** città e architetture immaginarie. Tema libero: ogni giorno una sorpresa, con lo stile sempre riconoscibile. Variare molto luogo, punto di vista, ora del giorno, tipo di edifici ed elemento che attraversa le tavole.
+- **Colori:** pastello e morbidi (lilla, rosa, menta, pesca, azzurro, crema), con un viola profondo per i contrasti. Variare la dominante da un giorno all'altro. I neon sono luci morbide, non fondi scuri.
+- **Pois e retino:** il segno pop che resta. Retino a punti sfumato per ombre, cieli e superfici.
+- **Forme:** campiture piatte e volumi a due facce; niente contorno nero, linee sottili viola solo dove servono.
+- **Cyberpunk:** neon, antenne, monorotaie, veicoli volanti, insegne con segni astratti.
+- **Vietati:** testo, lettere, numeri, ideogrammi, loghi, marchi, personaggi, persone reali, simboli riconoscibili di prodotti (es. tasti di console), copie di opere, film o videogiochi esistenti.
+- Soggetto, composizione e idea diversi da tutti quelli in `art/*.json`.
 
-| Giorno | Rubrica | Stile |
-| --- | --- | --- |
-| Lunedì | Italia a pois — oggetti, cibi e simboli della vita italiana | Pois |
-| Martedì | Animali | Pop art classica |
-| Mercoledì | Stagione e ricorrenze | Pois |
-| Giovedì | In cucina — cibi e piatti | Pop art classica |
-| Venerdì | Oggetti quotidiani e vintage | Pois |
-| Sabato | In viaggio — veicoli, paesaggi, luoghi immaginari | Pop art classica |
-| Domenica | Piante, fiori e natura | Pois |
-
-Ricorrenze: se oggi o domani cade una ricorrenza (es. Halloween 31/10, San Martino 11/11, Immacolata 8/12, Natale 24–26/12, Capodanno, Befana 6/1, San Valentino 14/2, Carnevale, Pasqua, 1 maggio, Ferragosto 15/8), il tema diventa la ricorrenza, mantenendo lo stile del giorno. Soggetti generici e inventati, mai marchi o personaggi.
-
-## Regole dell'immagine
-- Originale, disegnata da Claude come SVG **1080×1350 verticale 4:5** (`width="1080" height="1350" viewBox="0 0 1080 1350"`), nessuna foto, nessun asset esterno.
-- Soggetto centrato: la griglia del profilo ritaglia in 3:4 e taglia ~35 px per lato; lì solo sfondo o pattern.
-- **Nessun testo**: niente `<text>`, lettere, numeri, loghi, balloon con parole, marchi o personaggi protetti, persone reali.
-- Contorni neri spessi sempre.
-- **Stile "pois"** (ispirato a Yayoi Kusama): pois ossessivi e ripetuti su soggetto e sfondo, reti infinite di archi o anelli, pattern che continuano oltre i bordi, punti di diametro variabile, poche tinte sature in forte contrasto, forme che si moltiplicano. Solo lo stile: niente zucche a pois, stanze a specchi o altre opere riconoscibili; il nome dell'artista non compare mai.
-- **Stile "pop art classica"**: colori piatti saturi, retino Ben-Day, raggi pop, ombra piena fuori registro, stelle e scintille, tratteggio obliquo nelle ombre, gocce a contorno spesso. Nessuna copia di opere esistenti (niente Campbell's, Marilyn, pannelli di Lichtenstein).
-- **Stile "sorgente"** (dal 2026-12-10, inventato per questo progetto e ispirato alla programmazione) si innesta su TUTTE le creazioni, insieme allo stile del giorno, senza mai mostrare codice, caratteri o simboli:
-  - nei giorni **pois** → variante **Albero**: il soggetto (o una sua parte importante) è costruito come un albero di nodi: pois contornati collegati da archi spessi, che partono da una radice e si ramificano; i nodi si rimpiccioliscono allontanandosi dalla radice e cambiano colore a ogni livello di profondità; sullo sfondo piccoli grafi sparsi di nodi e archi che continuano oltre i bordi.
-  - nei giorni **classica** → variante **Diff**: il soggetto è affettato in fasce orizzontali che scivolano alternativamente a destra e a sinistra di 30–45 px, come righe aggiunte e tolte; sfondo a fasce orizzontali con alcune righe tinte in due colori di "aggiunta" e "rimozione" e una colonna-margine; marcatori a pillola pieni (senza segni + o −) a margine delle fasce spostate. Le fasce si costruiscono con `clipPath` rettangolari e un gruppo traslato per fascia.
-  - JSON: `"style": "pois+albero"` oppure `"classica+diff"`; la `technique` descrive come la variante è stata applicata quel giorno (radice, profondità, ampiezza dello scorrimento, ecc.), sempre diversa dalle precedenti.
-- Soggetto e tecnica diversi da tutti quelli già in `art/*.json`.
-- Colori solo tramite i segnaposto `{{BG}} {{DOT}} {{C1}} {{C2}} {{C3}} {{INK}}` (bianco `#FFFFFF` ammesso).
-
-## Le tre visioni
-Le 3 palette in `art/AAAA-MM-GG.json` danno tre atmosfere nettamente diverse della stessa scena (es. giorno / notte neon / tramonto). La prima palette deve essere la più luminosa e leggibile, perché fa da copertina del carosello.
+## Panorama continuo
+- Un solo SVG `width="3240" height="1350" viewBox="0 0 3240 1350"`, colori diretti, tagliato a x=1080 e x=2160.
+- Un elemento attraversa tutte e tre le tavole (strada, fiume, cavo, ponte...) e qualcosa supera ogni taglio, per invitare a scorrere.
+- Ogni tavola funziona anche da sola e ha un proprio punto forte. La prima fa da copertina: idea chiara e soggetto ben visibile.
+- La griglia del profilo taglia ~35 px per lato della prima tavola: lì niente di essenziale.
+- `tools/esempio_panorama.py` contiene l'opera di riferimento e gli attrezzi di disegno: riusare gli attrezzi, mai la composizione.
 
 ## Didascalia
-Campo `caption` nel JSON, in italiano: 3–5 frasi evocative che descrivono la scena, una riga vuota, una frase che nomina le tre visioni, una riga vuota e **3–5 hashtag** in minuscolo senza accenti: sempre `#popart #popartitaliana #illustrazione`, più 1–2 legati al soggetto o alla rubrica (es. `#carciofo #halloween`). Mai nomi di artisti o marchi. Max 2200 caratteri.
+Campo `caption`, in italiano, tono **ironico**: 2–3 frasi brevi con umorismo asciutto sulla scena, una riga vuota, un breve invito a scorrere (sempre diverso), una riga vuota, 3–5 hashtag minuscoli senza accenti: sempre `#popart #popartitaliana #illustrazione`, più 1–2 legati alla scena. Mai nomi di artisti o marchi, mai battute su persone o gruppi.
 
 ## Passi
 1. `pip install --break-system-packages -q -r requirements.txt`.
-2. `D=AAAA-MM-GG` (Europe/Rome). Se `art/$D.json` ha `published` con `make_execution`, fermarsi.
-3. Scrivere `art/$D.svg` e `art/$D.json` (`subject`, `technique`, `rubric`, `style`, `palettes` ×3, `caption`).
-4. `python3 tools/render.py art/$D.svg art/$D.json images/$D` → 3 JPEG 1080×1350.
-5. Controllare le 3 immagini: nessun testo, soggetto leggibile, visioni diverse.
+2. `D=AAAA-MM-GG` (Europe/Rome). Se `art/$D.json` ha `published` con `make_execution`, fermarsi. Se esiste ma non è pubblicato, passare al passo 7.
+3. Scrivere `art/$D.svg` (meglio se generato con Python) e `art/$D.json` (`subject`, `technique`, `style`, `palette`, `caption`).
+4. `python3 tools/render.py art/$D.svg art/$D.json images/$D` → 3 JPEG 1080×1350 più `panorama.jpg` di controllo.
+5. Guardare panorama e 3 tavole: nessun testo, tagli continui, ogni tavola forte da sola. Correggere almeno una volta i punti deboli.
 6. Commit e push su `main`.
 7. Verificare le immagini: `https://raw.githubusercontent.com/magrinicristian/popart/main/images/$D/{1,2,3}.jpg`.
 8. Carosello: scenario Make **6457518** con `{"date": D, "caption": <caption>}`, `responsive: true`.
