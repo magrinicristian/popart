@@ -1,6 +1,6 @@
 # Pop art quotidiana
 
-Ogni giorno una nuova pop art originale, senza testi: città surreali cyberpunk in colori pastello, come panorama continuo in un carosello di 3 immagini su @magrinicristian.
+Ogni giorno una nuova pop art originale, senza testi: città surreali cyberpunk in colori scuri, come panorama continuo in un carosello di 3 immagini su @magrinicristian.
 
 - `art/AAAA-MM-GG.svg` — sorgente: panorama 3240×1350 a colori diretti dal 2026-12-31; prima, segnaposto di colore
 - `art/AAAA-MM-GG.json` — soggetto, tecnica, stile, palette e didascalia

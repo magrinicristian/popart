@@ -5,9 +5,9 @@ Ogni giorno alle 18:30 circa (Europe/Rome) Claude inventa una nuova pop art e la
 ## Stile (dal 2026-12-31)
 - **Direzione:** surreale e onirica, in un futuro cyberpunk immaginario. Ogni opera ha almeno un'idea impossibile e leggibile subito (gravità invertita, scale assurde, interni ed esterni scambiati, edifici che si comportano da altro).
 - **Soggetti:** città e architetture immaginarie. Tema libero: ogni giorno una sorpresa, con lo stile sempre riconoscibile. Variare molto luogo, punto di vista, ora del giorno, tipo di edifici ed elemento che attraversa le tavole.
-- **Colori:** pastello e morbidi (lilla, rosa, menta, pesca, azzurro, crema), con un viola profondo per i contrasti. Variare la dominante da un giorno all'altro. I neon sono luci morbide, non fondi scuri.
+- **Colori:** scuri e profondi, con **impronta maschile**. Fondi blu notte, petrolio, grafite, antracite; materiali acciaio, ruggine, rame, ottone, cuoio, verde bottiglia; luci ambra, arancio e ciano. Almeno il 60% dell'immagine scuro, con un forte punto luce per tavola perché resti leggibile in piccolo. Variare la dominante da un giorno all'altro. Niente pastello, rosa, lilla o menta.
 - **Pois e retino:** il segno pop che resta. Retino a punti sfumato per ombre, cieli e superfici.
-- **Forme:** campiture piatte e volumi a due facce; niente contorno nero, linee sottili viola solo dove servono.
+- **Forme:** squadrate, solide, industriali: volumi a due facce, tetti inclinati, diagonali, strutture meccaniche, veicoli spigolosi. Niente forme tenere o giocattolose, niente contorno nero spesso; linee sottili acciaio solo dove servono.
 - **Cyberpunk:** neon, antenne, monorotaie, veicoli volanti, insegne con segni astratti.
 - **Vietati:** testo, lettere, numeri, ideogrammi, loghi, marchi, personaggi, persone reali, simboli riconoscibili di prodotti (es. tasti di console), copie di opere, film o videogiochi esistenti.
 - Soggetto, composizione e idea diversi da tutti quelli in `art/*.json`.
