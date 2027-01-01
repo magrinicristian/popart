@@ -2,6 +2,17 @@
   "subject": "porto-città al crepuscolo sotto un mare sospeso e capovolto: una nave portacontainer galleggia a testa in giù con elica e timone verso l'alto e container, plancia e gru che pendono sulla città, un faro appeso a uno scoglio rovesciato punta i suoi fasci verso i tetti, un grattacielo buca la superficie del mare e un rimorchiatore capovolto tira un cavo verso il faro",
   "technique": "panorama continuo 3240x1350 legato dalla superficie del mare sospeso e da un viadotto a traliccio color ruggine; dominante verde bottiglia e grafite con sole basso arancio e luci ambra e ciano; retino sfumato sul mare, sullo scafo in trasparenza, sul sole e sulle facciate; catena d'ancora che scende dalla prua al tetto di una torre oltre il primo taglio, cavo del rimorchiatore oltre il secondo; gocce che cadono dal mare, canale in primo piano con riflessi",
   "style": "panorama-surreale-cyberpunk",
-  "palette": ["#0C2422", "#1F4D3E", "#3A4448", "#8A3B22", "#FF9440", "#46D6C8"],
-  "caption": "Qui il mare sta sopra la città, per questo nessuno stende il bucato. Le navi attraccano al contrario e scaricano i container direttamente sui tetti. Il faro serve soprattutto a ricordare da che parte è il basso.\n\nTrascina di lato: la marea arriva dall'alto.\n\n#popart #popartitaliana #illustrazione #cyberpunk #maresospeso"
+  "palette": [
+    "#0C2422",
+    "#1F4D3E",
+    "#3A4448",
+    "#8A3B22",
+    "#FF9440",
+    "#46D6C8"
+  ],
+  "caption": "Qui il mare sta sopra la città, per questo nessuno stende il bucato. Le navi attraccano al contrario e scaricano i container direttamente sui tetti. Il faro serve soprattutto a ricordare da che parte è il basso.\n\nTrascina di lato: la marea arriva dall'alto.\n\n#popart #popartitaliana #illustrazione #cyberpunk #maresospeso",
+  "published": {
+    "at": "2027-01-01T18:29:28+01:00",
+    "make_execution": "20f88ed0950149a692448cd4a8a5107f"
+  }
 }
